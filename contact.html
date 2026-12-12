@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="About Bianca Gruber and how to get in touch.">
+  <title>About &amp; Contact | Bianca Gruber</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Bianca <span>Gruber</span></a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-intro" aria-labelledby="about-title">
+      <p class="eyebrow">A little about me</p>
+      <h1 id="about-title">Hi, I’m Bianca.</h1>
+      <p class="intro-copy">I’m a stay-at-home mom of six, a wife, and a caregiver in my family. I love animals and working with computers, and I’m currently learning IT. I’m curious, practical, and happy to keep growing one skill at a time.</p>
+    </section>
+
+    <section class="about-grid" aria-label="About Bianca">
+      <article class="about-card about-card-lilac">
+        <p class="eyebrow">What I’m learning</p>
+        <h2>IT &amp; web skills</h2>
+        <p>I’m developing my understanding of HTML semantics, document structure, information architecture, and wireframing.</p>
+      </article>
+
+      <article class="about-card about-card-peach">
+        <p class="eyebrow">What I enjoy</p>
+        <h2>Animals &amp; making things</h2>
+        <p>I enjoy animals, computers, and hands-on interests like welding and carpentry. I like learning how things fit together and how to make them useful.</p>
+      </article>
+    </section>
+
+    <section class="contact-section" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <p class="eyebrow">Let’s connect</p>
+        <h2 id="contact-title">Get in touch</h2>
+        <p>Have a question or want to say hello? Send me a message using the form. You can also email me directly.</p>
+        <a class="email-link" href="mailto:Biancagruber766@gmail.com">Biancagruber766@gmail.com</a>
+        <p class="location-note">Based in Paducah, Kentucky</p>
+      </div>
+
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-alert" id="form-alert" role="alert" aria-live="assertive"></div>
+
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+          <p class="field-error" id="name-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+          <p class="field-error" id="email-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject" required aria-describedby="subject-error">
+            <option value="">Choose a topic</option>
+            <option value="question">A question</option>
+            <option value="project">A project</option>
+            <option value="other">Something else</option>
+          </select>
+          <p class="field-error" id="subject-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required aria-describedby="message-error" placeholder="Write your message here…"></textarea>
+          <p class="field-error" id="message-error"></p>
+        </div>
+
+        <button type="submit">Open email draft <span aria-hidden="true">↗</span></button>
+        <p class="form-note">Your email app will open with the message ready for you to review and send.</p>
+        <p id="success-message" class="success" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <aside class="advice" aria-labelledby="advice-heading">
+      <div>
+        <p class="eyebrow">A little inspiration</p>
+        <h2 id="advice-heading">A thought for today</h2>
+        <p id="advice-text" aria-live="polite">A little curiosity can take you somewhere unexpected.</p>
+      </div>
+      <button id="advice-button" type="button">Get another thought</button>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Bianca Gruber</p>
+    <a href="mailto:Biancagruber766@gmail.com">Send me an email</a>
+  </footer>
+</body>
+</html>
