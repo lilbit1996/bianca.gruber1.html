@@ -1,9 +1,9 @@
 :root {
   --ink: #242044;
-  --muted: #626684;
+  --muted: #485066;
   --paper: #fffdf9;
   --page: #fff8ef;
-  --purple: #6941c6;
+  --purple: #5a2eb8;
   --purple-dark: #4d2ca0;
   --pink: #ef5b91;
   --coral: #ff8066;
@@ -541,7 +541,7 @@ section {
 
 .form-note {
   margin: var(--space-2) 0 0;
-  color: var(--muted);
+  color: #4a4a4a;
   font-size: .86rem;
 }
 
